@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills - Sai Vallabha Linga</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-dark text-light border-0">
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Sai Vallabha Linga</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="qualifications.html">Qualifications</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link active dropdown-toggle" href="#" id="skillsDropdown" role="button" data-bs-toggle="dropdown">Skills</a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="skills.html">All Skills</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="skills.html#programming">Programming</a></li>
+                            <li><a class="dropdown-item" href="skills.html#webdev">Web Dev</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="certifications.html">Certifications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="activities.html">Activities</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5 pt-4">
+        <h2 id="programming" class="text-center mb-5">Technical Mastery</h2>
+
+        <!-- Skills with Progress Bars & List Groups -->
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <div class="p-4 bg-secondary bg-opacity-25 rounded border border-secondary shadow-sm">
+                    <h3 class="mb-4 text-primary fw-bold">Programming Languages</h3>
+                    
+                    <div class="mb-4">
+                        <label class="d-flex justify-content-between mb-1">
+                            <span>Java (OOP)</span>
+                            <span class="text-secondary">85%</span>
+                        </label>
+                        <div class="progress bg-dark" style="height: 12px;">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" role="progressbar" style="width: 85%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="d-flex justify-content-between mb-1">
+                            <span>Python (DSA)</span>
+                            <span class="text-secondary">75%</span>
+                        </label>
+                        <div class="progress bg-dark" style="height: 12px;">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated bg-success" role="progressbar" style="width: 75%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="d-flex justify-content-between mb-1">
+                            <span>C Programming</span>
+                            <span class="text-secondary">80%</span>
+                        </label>
+                        <div class="progress bg-dark" style="height: 12px;">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated bg-info" role="progressbar" style="width: 80%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="d-flex justify-content-between mb-1">
+                            <span>JavaScript (ES6+)</span>
+                            <span class="text-secondary">65%</span>
+                        </label>
+                        <div class="progress bg-dark" style="height: 12px;">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning" role="progressbar" style="width: 65%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="webdev" class="col-lg-6">
+                <div class="p-4 bg-secondary bg-opacity-25 rounded border border-secondary shadow-sm h-100">
+                    <h3 class="mb-4 text-info fw-bold">Web Development & Tools</h3>
+                    <div class="list-group list-group-flush bg-transparent">
+                        <div class="list-group-item bg-transparent text-secondary border-secondary p-3">
+                            <h5 class="mb-1 text-light">Frontend Foundations</h5>
+                            <p class="mb-0 text-secondary">HTML5, CSS3, Bootstrap 5</p>
+                        </div>
+                        <div class="list-group-item bg-transparent text-secondary border-secondary p-3">
+                            <h5 class="mb-1 text-light">Frameworks & Libraries</h5>
+                            <p class="mb-0 text-secondary">React (Learning), Bootstrap Utilities</p>
+                        </div>
+                        <div class="list-group-item bg-transparent text-secondary border-secondary p-3">
+                            <h5 class="mb-1 text-light">Development Tooling</h5>
+                            <ul class="mb-0 text-secondary">
+                                <li>Git & GitHub (Version Control)</li>
+                                <li>VS Code (Integrated Development)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer text-center mt-auto bg-dark border-top border-secondary py-4">
+        <div class="container">
+            <p class="text-secondary mb-0">&copy; 2026 Sai Vallabha Linga. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
